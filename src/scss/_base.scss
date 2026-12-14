@@ -21,3 +21,32 @@ body {
   letter-spacing: 3px;
   font-size: 0.85rem;
 }
+
+.section-header {
+  h2 {
+    margin-bottom: 0 !important;
+  }
+}
+
+.toggle-arrow {
+  cursor: pointer;
+  user-select: none;
+  font-size: 1.2rem;
+  line-height: 1;
+  padding: 2px 6px;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    opacity: 0.7;
+  }
+
+  // Клас обертання стрілки при згортанні блоку
+  &.rotated {
+    transform: rotate(-90deg);
+  }
+}
+
+// Службовий клас для приховування контенту
+.is-hidden {
+  display: none !important;
+}

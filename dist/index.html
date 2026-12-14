@@ -4,29 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Laura Parker — UI & UX Designer</title>
-  <!-- Bootstrap підключається першим -->
   <link rel="stylesheet" href="css/bootstrap.min.css">
-  <!-- Новий скомпільований та мініфікований файл стилів -->
   <link rel="stylesheet" href="css/index.min.css">
 </head>
 <body class="bg-light py-5">
 
   <div class="container resume-wrapper shadow-lg bg-white p-0">
     
-    <!-- ВЕРХНІЙ БЛОК: Ім'я, контакти та фото -->
+    <!-- ВЕРХНІЙ БЛОК -->
     <div class="row g-0">
-      <!-- Ліва частина шапки -->
       <div class="col-md-7 d-flex flex-column justify-content-between">
         <div class="p-4 p-md-5">
-          <h1 class="display-4 fw-bold text-uppercase lh-1 mb-2 tracking-wide">
-            Laura<br>Parker
+          <!-- 1. Елемент з id="personName" для підстановки імені через JS -->
+          <h1 id="personName" class="display-4 fw-bold text-uppercase lh-1 mb-2 tracking-wide">
+            <!-- Ім'я підставиться автоматично при завантаженні -->
           </h1>
           <p class="text-uppercase text-secondary letter-spacing-2 mb-0">
             UI &amp; UX Designer
           </p>
         </div>
 
-        <!-- Чорна панель контактів -->
         <div class="bg-dark text-white px-4 px-md-5 py-3">
           <div class="row g-2 small">
             <div class="col-sm-4">
@@ -45,114 +42,136 @@
         </div>
       </div>
 
-      <!-- Права частина шапки (Фото + декоративний акцент) -->
       <div class="col-md-5 position-relative bg-secondary-subtle d-flex align-items-end justify-content-center pt-4">
         <img src="imgs/avatar.jpg" alt="Laura Parker" class="img-fluid avatar-img">
         <span class="decor-square bg-dark d-none d-md-block"></span>
       </div>
     </div>
 
-    <!-- ОСНОВНИЙ КОНТЕНТ: Дві колонки -->
+    <!-- ОСНОВНИЙ КОНТЕНТ -->
     <div class="row g-0">
       
-      <!-- Ліва колонка (Profile, Experience, Reference) -->
+      <!-- Ліва колонка -->
       <div class="col-md-7 p-4 p-md-5">
         
-        <!-- PROFILE -->
+        <!-- PROFILE (з кнопкою-стрілкою) -->
         <section class="mb-5">
-          <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-3">Profile</h2>
-          <p class="text-muted small lh-lg mb-0">
-            Passionate UI &amp; UX designer focused on crafting clean, intuitive, and user-centered digital interfaces. Experienced in wireframing, interactive prototyping, and translating complex user needs into accessible visual systems.
-          </p>
-        </section>
-
-        <!-- EXPERIENCE -->
-        <section class="mb-5">
-          <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-3">Experience</h2>
-          
-          <div class="mb-4">
-            <div class="d-flex justify-content-between align-items-center mb-1">
-              <h3 class="h6 fw-bold mb-0">Senior UX Designer - Present</h3>
-              <span class="badge text-bg-dark rounded-0">Current</span>
-            </div>
-            <div class="small fw-medium text-secondary mb-2">Company Name / Location</div>
-            <p class="text-muted small mb-0">
-              Leading end-to-end product design initiatives, conducting user research, and maintaining scalable design systems across web and mobile platforms.
+          <div class="d-flex justify-content-between align-items-center mb-3 section-header">
+            <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-0">Profile</h2>
+            <span class="toggle-arrow" title="Згорнути/розгорнути">&#9662;</span>
+          </div>
+          <div class="section-content">
+            <p class="text-muted small lh-lg mb-0">
+              Passionate UI &amp; UX designer focused on crafting clean, intuitive, and user-centered digital interfaces. Experienced in wireframing, interactive prototyping, and translating complex user needs into accessible visual systems.
             </p>
           </div>
+        </section>
 
-          <div>
-            <h3 class="h6 fw-bold mb-1">UX Designer - 2016</h3>
-            <div class="small fw-medium text-secondary mb-2">Company Name / Location</div>
-            <p class="text-muted small mb-0">
-              Designed responsive web interfaces, collaborated closely with front-end engineers, and improved user onboarding flows through usability testing.
-            </p>
+        <!-- EXPERIENCE (з кнопкою-стрілкою) -->
+        <section class="mb-5">
+          <div class="d-flex justify-content-between align-items-center mb-3 section-header">
+            <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-0">Experience</h2>
+            <span class="toggle-arrow" title="Згорнути/розгорнути">&#9662;</span>
+          </div>
+          <div class="section-content">
+            <div class="mb-4">
+              <div class="d-flex justify-content-between align-items-center mb-1">
+                <h3 class="h6 fw-bold mb-0">Senior UX Designer - Present</h3>
+                <span class="badge text-bg-dark rounded-0">Current</span>
+              </div>
+              <div class="small fw-medium text-secondary mb-2">Company Name / Location</div>
+              <p class="text-muted small mb-0">
+                Leading end-to-end product design initiatives, conducting user research, and maintaining scalable design systems across web and mobile platforms.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="h6 fw-bold mb-1">UX Designer - 2016</h3>
+              <div class="small fw-medium text-secondary mb-2">Company Name / Location</div>
+              <p class="text-muted small mb-0">
+                Designed responsive web interfaces, collaborated closely with front-end engineers, and improved user onboarding flows through usability testing.
+              </p>
+            </div>
           </div>
         </section>
 
         <!-- REFERENCE -->
         <section>
-          <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-3">Reference</h2>
-          <div class="row">
-            <div class="col-sm-6 border-end-sm mb-3 mb-sm-0">
-              <div class="small text-muted">Senior Designer</div>
-              <div class="fw-bold small">Jhon Ander Smith</div>
-              <div class="small text-muted">Company name here</div>
-            </div>
-            <div class="col-sm-6 ps-sm-4">
-              <div class="small text-muted">Senior Designer</div>
-              <div class="fw-bold small">Jhon Smith</div>
-              <div class="small text-muted">Company name here</div>
+          <div class="d-flex justify-content-between align-items-center mb-3 section-header">
+            <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-0">Reference</h2>
+            <span class="toggle-arrow" title="Згорнути/розгорнути">&#9662;</span>
+          </div>
+          <div class="section-content">
+            <div class="row">
+              <div class="col-sm-6 border-end-sm mb-3 mb-sm-0">
+                <div class="small text-muted">Senior Designer</div>
+                <div class="fw-bold small">Jhon Ander Smith</div>
+                <div class="small text-muted">Company name here</div>
+              </div>
+              <div class="col-sm-6 ps-sm-4">
+                <div class="small text-muted">Senior Designer</div>
+                <div class="fw-bold small">Jhon Smith</div>
+                <div class="small text-muted">Company name here</div>
+              </div>
             </div>
           </div>
         </section>
 
       </div>
 
-      <!-- Права колонка (Education, Language, Skills) -->
+      <!-- Права колонка -->
       <div class="col-md-5 bg-light-gray p-4 p-md-5 d-flex flex-column justify-content-between">
         <div>
           <!-- EDUCATION -->
           <section class="mb-5">
-            <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-3">Education</h2>
-            
-            <div class="mb-3">
-              <div class="small text-muted">2014 - 2016</div>
-              <div class="fw-bold small">Degree / Major Name</div>
-              <div class="small text-secondary">University name here</div>
+            <div class="d-flex justify-content-between align-items-center mb-3 section-header">
+              <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-0">Education</h2>
+              <span class="toggle-arrow" title="Згорнути/розгорнути">&#9662;</span>
             </div>
+            <div class="section-content">
+              <div class="mb-3">
+                <div class="small text-muted">2014 - 2016</div>
+                <div class="fw-bold small">Degree / Major Name</div>
+                <div class="small text-secondary">University name here</div>
+              </div>
 
-            <div>
-              <div class="small text-muted">2010 - 2014</div>
-              <div class="fw-bold small">Degree / Major Name</div>
-              <div class="small text-secondary">University name here</div>
+              <div>
+                <div class="small text-muted">2010 - 2014</div>
+                <div class="fw-bold small">Degree / Major Name</div>
+                <div class="small text-secondary">University name here</div>
+              </div>
             </div>
           </section>
 
-          <!-- LANGUAGE (Використання списків Bootstrap) -->
+          <!-- LANGUAGE -->
           <section class="mb-5">
-            <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-3">Language</h2>
-            <ul class="list-group list-group-flush custom-square-list">
-              <li class="list-group-item bg-transparent border-0 px-0 py-1 small">English</li>
-              <li class="list-group-item bg-transparent border-0 px-0 py-1 small">French</li>
-              <li class="list-group-item bg-transparent border-0 px-0 py-1 small">Spanish</li>
-            </ul>
+            <div class="d-flex justify-content-between align-items-center mb-3 section-header">
+              <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-0">Language</h2>
+              <span class="toggle-arrow" title="Згорнути/розгорнути">&#9662;</span>
+            </div>
+            <div class="section-content">
+              <ul class="list-group list-group-flush custom-square-list">
+                <li class="list-group-item bg-transparent border-0 px-0 py-1 small">English</li>
+                <li class="list-group-item bg-transparent border-0 px-0 py-1 small">French</li>
+                <li class="list-group-item bg-transparent border-0 px-0 py-1 small">Spanish</li>
+              </ul>
+            </div>
           </section>
 
-          <!-- SKILLS (Використання списків Bootstrap) -->
+          <!-- SKILLS (3. Контейнер id="skillsList" заповнюватиметься через JS) -->
           <section class="mb-4">
-            <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-3">Skills</h2>
-            <ul class="list-group list-group-flush custom-square-list">
-              <li class="list-group-item bg-transparent border-0 px-0 py-1 small">Photoshop</li>
-              <li class="list-group-item bg-transparent border-0 px-0 py-1 small">Illustrator</li>
-              <li class="list-group-item bg-transparent border-0 px-0 py-1 small">InDesign</li>
-              <li class="list-group-item bg-transparent border-0 px-0 py-1 small">After Effects</li>
-              <li class="list-group-item bg-transparent border-0 px-0 py-1 small">Sketch</li>
-            </ul>
+            <div class="d-flex justify-content-between align-items-center mb-3 section-header">
+              <h2 class="h5 fw-bold text-uppercase letter-spacing-1 mb-0">Skills</h2>
+              <span class="toggle-arrow" title="Згорнути/розгорнути">&#9662;</span>
+            </div>
+            <div class="section-content">
+              <ul id="skillsList" class="list-group list-group-flush custom-square-list">
+                <!-- Сюди JS згенерує список навичок -->
+              </ul>
+            </div>
           </section>
         </div>
 
-        <!-- Bootstrap кнопка -->
         <div class="pt-3">
           <a href="#" class="btn btn-outline-dark btn-sm rounded-0 w-100 text-uppercase letter-spacing-1" onclick="window.print(); return false;">
             Download / Print CV
@@ -163,9 +182,7 @@
     </div>
   </div>
 
-  <!-- Скрипти Bootstrap підключаються ПЕРШИМИ -->
   <script src="js/bootstrap.bundle.min.js"></script>
-  <!-- Власні скрипти підключаються ПІСЛЯ Bootstrap -->
   <script src="js/main.min.js"></script>
 </body>
 </html>
