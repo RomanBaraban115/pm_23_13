@@ -1,0 +1,20 @@
+{
+  "person": {
+    "firstName": "Laura",
+    "lastName": "Parker",
+    "position": "UI & UX Designer"
+  },
+  "skills": [
+    "Photoshop",
+    "Illustrator",
+    "InDesign",
+    "After Effects",
+    "Sketch",
+    "Figma"
+  ],
+  "languages": [
+    "English",
+    "French",
+    "Spanish"
+  ]
+}
