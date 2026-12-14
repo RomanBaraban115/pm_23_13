@@ -1,0 +1,23 @@
+@use 'variables' as *;
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+body {
+  font-family: $font-main;
+  background-color: $color-bg-page;
+  color: $color-dark;
+}
+
+.resume-wrapper {
+  @extend %card-shadow-box; // наслідування стилів через @extend
+  max-width: $container-max-width;
+}
+
+.letter-spacing-1 {
+  letter-spacing: 2px;
+}
+
+.letter-spacing-2 {
+  letter-spacing: 3px;
+  font-size: 0.85rem;
+}

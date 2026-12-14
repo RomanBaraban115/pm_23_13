@@ -1,0 +1,30 @@
+@use 'variables' as *;
+
+.bg-light-gray {
+  background-color: $color-bg-sidebar;
+
+  section {
+    h2 {
+      @include section-heading(1.1rem, 2px);
+    }
+  }
+}
+
+// Вкладеність селекторів + математика
+.custom-square-list {
+  .list-group-item {
+    position: relative;
+    padding-left: ($base-spacing + 2px) !important; // 18px
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: $decor-size / 4;  // 6px
+      height: $decor-size / 4; // 6px
+      background-color: $color-dark;
+    }
+  }
+}

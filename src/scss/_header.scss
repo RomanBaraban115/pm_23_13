@@ -1,0 +1,17 @@
+@use 'variables' as *;
+
+.avatar-img {
+  // Математична операція для розрахунку висоти
+  max-height: ($base-spacing * 18) + 2px; // 290px
+  object-fit: cover;
+}
+
+.decor-square {
+  position: absolute;
+  // Математична операція: зміщення рівно на половину ширини квадрата (-12px)
+  right: -($decor-size / 2);
+  bottom: $base-spacing * 3; // 48px
+  width: $decor-size;
+  height: $decor-size;
+  background-color: $color-dark;
+}

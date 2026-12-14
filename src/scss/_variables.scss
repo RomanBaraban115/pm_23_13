@@ -1,0 +1,25 @@
+// --- ЗМІННІ (Variables) ---
+$font-main: 'Montserrat', sans-serif;
+$color-dark: #1a1a1a;
+$color-bg-page: #e9ecef;
+$color-bg-sidebar: #ededed;
+$color-border: #dee2e6;
+
+$base-spacing: 16px;
+$container-max-width: 850px;
+$decor-size: 24px;
+
+// --- МІКСІН (Mixin) ---
+@mixin section-heading($size: 1.15rem, $spacing: 2px) {
+  font-size: $size;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: $spacing;
+  margin-bottom: $base-spacing; // використання змінної
+}
+
+// --- ШАБЛОН ДЛЯ НАСЛІДУВАННЯ (@extend) ---
+%card-shadow-box {
+  background-color: #ffffff;
+  border-radius: 0;
+}

@@ -1,0 +1,22 @@
+@use 'variables' as *;
+
+.col-md-7 {
+  section {
+    h2 {
+      // Підключення міксіна
+      @include section-heading(1.1rem, 2px);
+    }
+
+    // Вкладеність селекторів
+    .badge {
+      font-weight: 600;
+      padding: ($base-spacing / 4) ($base-spacing / 2); // 4px 8px
+    }
+  }
+}
+
+@media (min-width: 576px) {
+  .border-end-sm {
+    border-right: 1px solid $color-border;
+  }
+}

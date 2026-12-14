@@ -6,6 +6,7 @@ const concat = require('gulp-concat');
 const uglify = require('gulp-uglify');
 const imagemin = require('gulp-imagemin');
 const browserSync = require('browser-sync').create();
+const rename = require('gulp-rename');
 
 // 1. Копіювання мініфікованого CSS Bootstrap
 function bootstrapCSS() {
@@ -32,9 +33,10 @@ function html() {
 
 // 4. Компіляція власного SCSS у CSS
 function styles() {
-  return src('src/scss/**/*.scss')
+  return src('src/scss/main.scss')
     .pipe(scss().on('error', scss.logError))
     .pipe(cssnano())
+    .pipe(rename('index.min.css'))
     .pipe(dest('dist/css'))
     .pipe(browserSync.stream());
 }
