@@ -1,13 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
 body {
-  background-color: white;
-  position: relative;
-  min-height: 100vh;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #e9ecef;
+  color: #1a1a1a;
 }
 
-.corner-img {
+.resume-wrapper {
+  max-width: 850px;
+}
+
+.bg-light-gray {
+  background-color: #ededed;
+}
+
+.letter-spacing-1 {
+  letter-spacing: 2px;
+}
+
+.letter-spacing-2 {
+  letter-spacing: 3px;
+  font-size: 0.85rem;
+}
+
+.avatar-img {
+  max-height: 290px;
+  object-fit: cover;
+}
+
+// Декоративний чорний квадрат праворуч на фото (як у макеті)
+.decor-square {
   position: absolute;
-  bottom: 20px;
-  right: 20px;
-  width: 100px;
-  height: auto;
+  right: -12px;
+  bottom: 45px;
+  width: 24px;
+  height: 24px;
+}
+
+// Вертикальний розділювач між референсами на великих екранах
+@media (min-width: 576px) {
+  .border-end-sm {
+    border-right: 1px solid #dee2e6;
+  }
+}
+
+// Кастомні квадратні маркери для списків Bootstrap
+.custom-square-list {
+  .list-group-item {
+    position: relative;
+    padding-left: 1.1rem !important;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 5px;
+      height: 5px;
+      background-color: #1a1a1a;
+    }
+  }
 }
